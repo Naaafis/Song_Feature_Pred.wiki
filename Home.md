@@ -13,6 +13,8 @@ Welcome to the Song_Feature_Pred wiki!
 
 # Resources
 
+* [SCC info](http://rcs.bu.edu/classes/DeepLearning/)
+
 * [Kaggle: Music Recommendation System using Spotify Dataset](https://www.kaggle.com/code/vatsalmavani/music-recommendation-system-using-spotify-dataset)
 
 * [Spotify to Spotify](https://towardsdatascience.com/spotify-to-spotipy-63a07bb182d5)
