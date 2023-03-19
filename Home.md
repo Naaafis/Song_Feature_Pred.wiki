@@ -11,3 +11,10 @@ Welcome to the Song_Feature_Pred wiki!
 ## List of online music databases
 
 [List of online music databases](https://en.wikipedia.org/wiki/List_of_online_music_databases)
+
+## Spotify API
+
+[Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
+
+
+
