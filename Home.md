@@ -8,6 +8,10 @@ Welcome to the Song_Feature_Pred wiki!
 
 [Kaggle: Music Recommendation System using Spotify Dataset](https://www.kaggle.com/code/vatsalmavani/music-recommendation-system-using-spotify-dataset)
 
+## Kaggle: Spotify to Spotify
+
+[Spotify to Spotify](https://towardsdatascience.com/spotify-to-spotipy-63a07bb182d5)
+
 ## Wikipedia: List of online music databases
 
 [List of online music databases](https://en.wikipedia.org/wiki/List_of_online_music_databases)
