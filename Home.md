@@ -13,25 +13,15 @@ Welcome to the Song_Feature_Pred wiki!
 
 # Resources
 
-* Kaggle: Music Recommendation System using Spotify Dataset
+* [Kaggle: Music Recommendation System using Spotify Dataset](https://www.kaggle.com/code/vatsalmavani/music-recommendation-system-using-spotify-dataset)
 
-* * [Kaggle: Music Recommendation System using Spotify Dataset](https://www.kaggle.com/code/vatsalmavani/music-recommendation-system-using-spotify-dataset)
+* [Spotify to Spotify](https://towardsdatascience.com/spotify-to-spotipy-63a07bb182d5)
 
-* medium: Spotify to Spotify
+* [List of online music databases](https://en.wikipedia.org/wiki/List_of_online_music_databases)
 
-* * [Spotify to Spotify](https://towardsdatascience.com/spotify-to-spotipy-63a07bb182d5)
+* [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
 
-* Wikipedia: List of online music databases
-
-* * [List of online music databases](https://en.wikipedia.org/wiki/List_of_online_music_databases)
-
-* Spotify API
-
-* * [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
-
-* medium: Getting random tracks using the Spotify API
-
-* * [Getting random tracks using the Spotify API](https://perryjanssen.medium.com/getting-random-tracks-using-the-spotify-api-61889b0c0c27)
+* [Getting random tracks using the Spotify API](https://perryjanssen.medium.com/getting-random-tracks-using-the-spotify-api-61889b0c0c27)
 
 
 
