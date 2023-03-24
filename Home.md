@@ -4,13 +4,6 @@ Welcome to the Song_Feature_Pred wiki!
 
 [Proposal](https://docs.google.com/document/d/1d3IdmdQi7JBXc21bn2ojL3X9wZguBa2u2q1gZVN_7H0/edit?usp=sharing)
 
-# Task Devision
-
-* temporal - Erfan
-* multi input - Nafis
-* multi class - Bahar
-* regression - Risheet
-
 # Resources
 
 * [SCC info](http://rcs.bu.edu/classes/DeepLearning/) and [SCC login](https://scc-ondemand1.bu.edu/pun/sys/dashboard)
@@ -24,6 +17,13 @@ Welcome to the Song_Feature_Pred wiki!
 * [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
 
 * [Getting random tracks using the Spotify API](https://perryjanssen.medium.com/getting-random-tracks-using-the-spotify-api-61889b0c0c27)
+
+# Task Division
+
+* temporal - Erfan
+* multi input - Nafis
+* multi class - Bahar
+* regression - Risheet
 
 
 
