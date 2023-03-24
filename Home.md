@@ -8,13 +8,13 @@ Welcome to the Song_Feature_Pred wiki!
 
 * [SCC info](http://rcs.bu.edu/classes/DeepLearning/) and [SCC login](https://scc-ondemand1.bu.edu/pun/sys/dashboard)
 
+* [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
+
 * [Kaggle: Music Recommendation System using Spotify Dataset](https://www.kaggle.com/code/vatsalmavani/music-recommendation-system-using-spotify-dataset)
 
 * [Towards Data Science: Spotify to Spotify](https://towardsdatascience.com/spotify-to-spotipy-63a07bb182d5)
 
 * [Wikipedia: List of online music databases](https://en.wikipedia.org/wiki/List_of_online_music_databases)
-
-* [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
 
 * [Medium: Getting random tracks using the Spotify API](https://perryjanssen.medium.com/getting-random-tracks-using-the-spotify-api-61889b0c0c27)
 
