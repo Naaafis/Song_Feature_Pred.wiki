@@ -18,6 +18,15 @@ Welcome to the Song_Feature_Pred wiki!
 
 * [Medium: Getting random tracks using the Spotify API](https://perryjanssen.medium.com/getting-random-tracks-using-the-spotify-api-61889b0c0c27)
 
+# Tips on starting the project on SCC
+
+* Click My Interactive Session
+* From the menu on the left choose Jupyter Notebook
+* Under "List of modules to load (space separated)" find miniconda
+* Under "Pre-Launch Command (optional)" type "conda activate spectogram"
+Scroll down and launch, Done!
+ 
+
 # Task Division
 
 * temporal - Erfan
