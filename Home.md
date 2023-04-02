@@ -12,7 +12,7 @@ Welcome to the Song_Feature_Pred wiki!
 
 * [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
 
-* [Using Deep Learning to Predict Hip-Hop Popularity on Spotify](https://towardsdatascience.com/using-deep-learning-to-predict-hip-hop-popularity-on-spotify-1125dc734ac2)
+* [Towards Data Science: Using Deep Learning to Predict Hip-Hop Popularity on Spotify](https://towardsdatascience.com/using-deep-learning-to-predict-hip-hop-popularity-on-spotify-1125dc734ac2)
 
 * [Kaggle: Music Recommendation System using Spotify Dataset](https://www.kaggle.com/code/vatsalmavani/music-recommendation-system-using-spotify-dataset)
 
