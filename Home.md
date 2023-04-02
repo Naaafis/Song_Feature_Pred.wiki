@@ -10,7 +10,7 @@ Welcome to the Song_Feature_Pred wiki!
 
 * Spectrograms are saved at [this URL](https://drive.google.com/drive/folders/1luAd4NLtKNsa8xg8YYpXu3Y_gyYH1l2P) 
 
-[PyTorch: WRITING CUSTOM DATASETS, DATALOADERS AND TRANSFORMS](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html)
+* [PyTorch: WRITING CUSTOM DATASETS, DATALOADERS AND TRANSFORMS](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html)
 
 * [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
 
