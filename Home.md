@@ -8,6 +8,8 @@ Welcome to the Song_Feature_Pred wiki!
 
 * [SCC info](http://rcs.bu.edu/classes/DeepLearning/) and [SCC login](https://scc-ondemand1.bu.edu/pun/sys/dashboard)
 
+* spectrograms are saved in this URL: https://drive.google.com/drive/folders/1luAd4NLtKNsa8xg8YYpXu3Y_gyYH1l2P 
+
 * [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
 
 * [Kaggle: Music Recommendation System using Spotify Dataset](https://www.kaggle.com/code/vatsalmavani/music-recommendation-system-using-spotify-dataset)
