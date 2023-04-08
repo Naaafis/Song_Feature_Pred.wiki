@@ -1,8 +1,9 @@
 Welcome to the Song_Feature_Pred wiki!
 
-# Proposal
+# Paper
 
 [Proposal](https://docs.google.com/document/d/1d3IdmdQi7JBXc21bn2ojL3X9wZguBa2u2q1gZVN_7H0/edit?usp=sharing)
+[Status Report](https://docs.google.com/document/d/1LU_MqKCy8n42sZlMHq9IEsUuX90LBLaQAZHiyK06CTI/edit?usp=sharing)
 
 # Resources
 
