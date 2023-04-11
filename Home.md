@@ -12,11 +12,11 @@ Welcome to the Song_Feature_Pred wiki!
 
 * [Spectrograms' URL](https://drive.google.com/drive/folders/1luAd4NLtKNsa8xg8YYpXu3Y_gyYH1l2P) 
 
+* [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
+
 # Example Projects
 
 * [PyTorch: WRITING CUSTOM DATASETS, DATALOADERS AND TRANSFORMS](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html)
-
-* [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
 
 * [Towards Data Science: Using Deep Learning to Predict Hip-Hop Popularity on Spotify](https://towardsdatascience.com/using-deep-learning-to-predict-hip-hop-popularity-on-spotify-1125dc734ac2)
 
