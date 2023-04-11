@@ -10,7 +10,7 @@ Welcome to the Song_Feature_Pred wiki!
 
 * [SCC info](http://rcs.bu.edu/classes/DeepLearning/) and [SCC login](https://scc-ondemand1.bu.edu/pun/sys/dashboard)
 
-* Spectrograms are saved at [this URL](https://drive.google.com/drive/folders/1luAd4NLtKNsa8xg8YYpXu3Y_gyYH1l2P) 
+* [Spectrograms' URL](https://drive.google.com/drive/folders/1luAd4NLtKNsa8xg8YYpXu3Y_gyYH1l2P) 
 
 * [PyTorch: WRITING CUSTOM DATASETS, DATALOADERS AND TRANSFORMS](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html)
 
