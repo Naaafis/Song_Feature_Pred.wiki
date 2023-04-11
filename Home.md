@@ -33,15 +33,6 @@ Welcome to the Song_Feature_Pred wiki!
 * Under "List of modules to load (space separated)" find miniconda
 * Under "Pre-Launch Command (optional)" type "conda activate spectogram"
 Scroll down and launch, Done!
- 
-
-# Task Division
-
-* temporal - Erfan
-* multi-input - Nafis
-* multi-class - Bahar
-* regression - Risheet
-
 
 
 
