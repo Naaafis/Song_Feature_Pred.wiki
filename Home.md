@@ -14,6 +14,8 @@ Welcome to the Song_Feature_Pred wiki!
 
 * [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-several-audio-features)
 
+* [Loading Image Data into PyTorch](https://ryanwingate.com/intro-to-machine-learning/deep-learning-with-pytorch/loading-image-data-into-pytorch/)
+
 * [PyTorch: WRITING CUSTOM DATASETS, DATALOADERS AND TRANSFORMS](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html)
 
 # Example Projects
